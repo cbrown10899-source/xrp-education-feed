@@ -1,0 +1,9 @@
+# Only curated lessons belong here. The research database and the full guide stay private.
+*
+!.gitignore
+!README.md
+!manifest.json
+!parts/
+!parts/*.json
+!tools/
+!tools/make_update.py
