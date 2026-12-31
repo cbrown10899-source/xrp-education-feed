@@ -1,0 +1,75 @@
+{
+ "feed": "education-feed-v1",
+ "version": 52,
+ "published": "2026-12-30",
+ "videos": 162,
+ "observations": 956,
+ "parts": [
+  {
+   "file": "parts/0035.json",
+   "sha256": "81b658c5f30b98702095b337b95cfca5b30af20e3e90c603c80ce8d16a6c915f"
+  },
+  {
+   "file": "parts/0038.json",
+   "sha256": "0990571f5888d9d708fcaed9c64f283eb74e01ed164683c890090686e73051c8"
+  },
+  {
+   "file": "parts/0051.json",
+   "sha256": "143b98bfc7fdc4fb30589b09898a77dd66e4dc5960b740c03fcb234efddc4816"
+  },
+  {
+   "file": "parts/0052.json",
+   "sha256": "8d2bd3c84d83b76d981418cfa9ee8a39a48153b8ced430ea30ca33d56a04ae2f"
+  }
+ ],
+ "history": [
+  {
+   "version": 51,
+   "published": "2026-12-30",
+   "videos": 162,
+   "observations": 956,
+   "parts": [
+    {
+     "file": "parts/0035.json",
+     "sha256": "81b658c5f30b98702095b337b95cfca5b30af20e3e90c603c80ce8d16a6c915f"
+    },
+    {
+     "file": "parts/0038.json",
+     "sha256": "0990571f5888d9d708fcaed9c64f283eb74e01ed164683c890090686e73051c8"
+    },
+    {
+     "file": "parts/0051.json",
+     "sha256": "143b98bfc7fdc4fb30589b09898a77dd66e4dc5960b740c03fcb234efddc4816"
+    }
+   ]
+  },
+  {
+   "version": 38,
+   "published": "2026-12-28",
+   "videos": 162,
+   "observations": 956,
+   "parts": [
+    {
+     "file": "parts/0035.json",
+     "sha256": "81b658c5f30b98702095b337b95cfca5b30af20e3e90c603c80ce8d16a6c915f"
+    },
+    {
+     "file": "parts/0038.json",
+     "sha256": "0990571f5888d9d708fcaed9c64f283eb74e01ed164683c890090686e73051c8"
+    }
+   ]
+  },
+  {
+   "version": 35,
+   "published": "2026-12-28",
+   "videos": 153,
+   "observations": 902,
+   "parts": [
+    {
+     "file": "parts/0035.json",
+     "sha256": "81b658c5f30b98702095b337b95cfca5b30af20e3e90c603c80ce8d16a6c915f"
+    }
+   ]
+  }
+ ]
+}
