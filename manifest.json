@@ -1,7 +1,7 @@
 {
  "feed": "education-feed-v1",
- "version": 53,
- "published": "2026-12-31",
+ "version": 54,
+ "published": "2027-01-01",
  "videos": 187,
  "observations": 1028,
  "parts": [
@@ -24,9 +24,41 @@
   {
    "file": "parts/0053.json",
    "sha256": "92b95cbb15719f7abddd37bb475e1ecbe5bf18780b8526f142dcb7605f1f8b73"
+  },
+  {
+   "file": "parts/0054.json",
+   "sha256": "693ba5f173d49b6fe3c4db6a0d04bccb140ed805545176592ec13fa28be1fa45"
   }
  ],
  "history": [
+  {
+   "version": 53,
+   "published": "2026-12-31",
+   "videos": 187,
+   "observations": 1028,
+   "parts": [
+    {
+     "file": "parts/0035.json",
+     "sha256": "81b658c5f30b98702095b337b95cfca5b30af20e3e90c603c80ce8d16a6c915f"
+    },
+    {
+     "file": "parts/0038.json",
+     "sha256": "0990571f5888d9d708fcaed9c64f283eb74e01ed164683c890090686e73051c8"
+    },
+    {
+     "file": "parts/0051.json",
+     "sha256": "143b98bfc7fdc4fb30589b09898a77dd66e4dc5960b740c03fcb234efddc4816"
+    },
+    {
+     "file": "parts/0052.json",
+     "sha256": "8d2bd3c84d83b76d981418cfa9ee8a39a48153b8ced430ea30ca33d56a04ae2f"
+    },
+    {
+     "file": "parts/0053.json",
+     "sha256": "92b95cbb15719f7abddd37bb475e1ecbe5bf18780b8526f142dcb7605f1f8b73"
+    }
+   ]
+  },
   {
    "feed": "education-feed-v1",
    "version": 52,
